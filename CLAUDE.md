@@ -1,5 +1,11 @@
 # stevkazt.github.io
 
+## Branch and pull request (always)
+- Work on your own branch (e.g. `wip/<topic>`) and open a pull request into `site`. Never push to `site` and never merge: the user (Johann) reviews and merges every PR by hand from the GitHub app. The default branch is `site`, and merging into it publishes the website.
+- Commit after every verified change and push right away, so nothing exists only on one machine.
+- Never commit secrets (`.env`, keys, tokens, passwords): check `git status` and the diff first. Never force-push or rewrite `site` without the user's explicit OK.
+- Write the PR title and description in plain, non-technical English, short: what changed and why, how to check it, and anything risky or needing his action (deploy, setting, data change; "Nothing" if none).
+
 ## Model choice
 Pick the model for the task so tokens last the week.
 - Default to Sonnet for everyday work: small fixes, UI tweaks, copy changes, PR conflicts, checks, docs.
