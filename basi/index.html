@@ -21,10 +21,12 @@
 <style>
 :root{--bg:#f6f5f1;--fg:#12141a;--dim:#5b606b;--navy:#14284b;--line:#e1ded6;--card:#fff}
 *{box-sizing:border-box}
+[hidden]{display:none!important}
 body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.5 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-text-size-adjust:100%}
 main{max-width:480px;margin:0 auto;padding:max(28px,env(safe-area-inset-top)) 18px max(40px,env(safe-area-inset-bottom))}
 header{text-align:center;margin-bottom:20px}
-header img{width:132px;height:132px;display:block;margin:0 auto 6px}
+header .hero{display:block;width:132px;margin:0 auto 6px;border-radius:16px}
+header img{width:132px;height:132px;display:block}
 h1{margin:0 0 6px;font-size:26px;line-height:1.2;letter-spacing:-.02em;font-weight:700}
 header p{margin:0;color:var(--dim);font-size:15px}
 .grid{display:grid;grid-template-columns:repeat(4,1fr);gap:6px;background:var(--card);border:1px solid var(--line);border-radius:20px;padding:12px;margin-bottom:22px}
@@ -36,7 +38,6 @@ header p{margin:0;color:var(--dim);font-size:15px}
 .tabs button[aria-selected="true"]{background:var(--card);color:var(--fg);box-shadow:0 1px 3px rgba(0,0,0,.08)}
 .tabs button:focus-visible{outline:3px solid #6b86c4;outline-offset:1px}
 .panel{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:18px}
-.panel[hidden]{display:none}
 .panel h2{margin:0 0 4px;font-size:20px;letter-spacing:-.01em}
 .panel .sub{margin:0 0 16px;color:var(--dim);font-size:15px}
 ol{margin:0;padding:0;list-style:none;counter-reset:s}
@@ -49,7 +50,6 @@ ol li b{font-weight:600}
 .btn:active{opacity:.85}
 .btn:focus-visible{outline:3px solid #6b86c4;outline-offset:2px}
 .note{margin:8px 0 0;color:var(--dim);font-size:14px}
-.note[hidden]{display:none}
 footer{text-align:center;color:var(--dim);font-size:13px;margin-top:26px}
 footer a{color:var(--navy);font-weight:600;text-decoration:none}
 </style>
@@ -57,7 +57,7 @@ footer a{color:var(--navy);font-weight:600;text-decoration:none}
 <body>
 <main>
   <header>
-    <img src="img/basi-hello.webp" width="132" height="132" alt="Basi saludando">
+    <a class="hero" href="png/basi-hello.png" data-goatcounter-click="basi-sticker-hello" data-goatcounter-title="Basi: sticker saludando"><img src="img/basi-hello.webp" width="132" height="132" alt="Basi saludando"></a>
     <h1>Stickers de Basi</h1>
     <p>13 stickers para WhatsApp. Gratis.</p>
   </header>
@@ -75,7 +75,6 @@ footer a{color:var(--navy);font-weight:600;text-decoration:none}
     <a href="png/basi-derp.png" data-goatcounter-click="basi-sticker-derp" data-goatcounter-title="Basi: sticker lengua afuera"><img src="img/basi-derp.webp" width="512" height="512" alt="Basi con la lengua afuera" loading="lazy"></a>
     <a href="png/basi-frozen.png" data-goatcounter-click="basi-sticker-frozen" data-goatcounter-title="Basi: sticker congelado"><img src="img/basi-frozen.webp" width="512" height="512" alt="Basi congelado" loading="lazy"></a>
     <a href="png/basi-wasnt-me.png" data-goatcounter-click="basi-sticker-wasnt-me" data-goatcounter-title="Basi: sticker yo no fui"><img src="img/basi-wasnt-me.webp" width="512" height="512" alt="Basi: yo no fui" loading="lazy"></a>
-    <a href="png/basi-hello.png" data-goatcounter-click="basi-sticker-hello" data-goatcounter-title="Basi: sticker saludando"><img src="img/basi-hello.webp" width="512" height="512" alt="Basi saludando" loading="lazy"></a>
   </div>
 
   <div class="tabs" role="tablist" aria-label="Tu celular">
@@ -105,7 +104,7 @@ footer a{color:var(--navy);font-weight:600;text-decoration:none}
       <li>Guarda los stickers en Fotos.
         <button class="btn" type="button" id="save-all" data-goatcounter-click="basi-iphone-guardar" data-goatcounter-title="Basi: guardar los 13 en Fotos" hidden>Guardar los 13 en Fotos</button>
         <p class="note" id="save-hint" hidden>En el menú que aparece, toca <b>Guardar 13 imágenes</b>.</p>
-        <p class="note" id="save-manual">Toca un sticker de arriba, mantenlo presionado y toca <b>Guardar en Fotos</b>.</p>
+        <p class="note" id="save-manual">Toca un sticker de esta página, mantenlo presionado y toca <b>Guardar en Fotos</b>.</p>
       </li>
       <li>En un chat de WhatsApp, toca el ícono de stickers en la caja de mensaje y luego el <b>+</b> grande.</li>
       <li>Elige un Basi de tus fotos y toca <b>Enviar</b>. WhatsApp lo guarda en tus stickers para la próxima vez.</li>
