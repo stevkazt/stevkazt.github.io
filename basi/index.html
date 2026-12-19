@@ -50,6 +50,12 @@ ol li b{font-weight:600}
 .btn:active{opacity:.85}
 .btn:focus-visible{outline:3px solid #6b86c4;outline-offset:2px}
 .note{margin:8px 0 0;color:var(--dim);font-size:14px}
+.note a{color:var(--navy);font-weight:600}
+.save{margin-bottom:22px}
+.save .btn{margin-top:0}
+.panel h3{margin:0 0 4px;font-size:16px;letter-spacing:-.01em;font-weight:700}
+.panel h3+ol{margin-top:12px}
+.panel ol+h3{margin-top:24px;padding-top:20px;border-top:1px solid var(--line)}
 footer{text-align:center;color:var(--dim);font-size:13px;margin-top:26px}
 footer a{color:var(--navy);font-weight:600;text-decoration:none}
 </style>
@@ -99,15 +105,29 @@ footer a{color:var(--navy);font-weight:600;text-decoration:none}
 
   <section class="panel" id="iphone" role="tabpanel" aria-labelledby="tab-iphone" hidden>
     <h2>En iPhone</h2>
-    <p class="sub">Se agregan uno por uno desde Fotos. Necesitas iOS 17 o más reciente.</p>
+    <p class="sub">Primero guarda los stickers en Fotos. Luego elige cómo agregarlos.</p>
+    <div class="save">
+      <button class="btn" type="button" id="save-all" data-goatcounter-click="basi-iphone-guardar" data-goatcounter-title="Basi: guardar los 13 en Fotos" hidden>Guardar los 13 en Fotos</button>
+      <p class="note" id="save-hint" hidden>En el menú que aparece, toca <b>Guardar 13 imágenes</b>.</p>
+      <p class="note" id="save-manual">Toca un sticker de esta página, mantenlo presionado y toca <b>Guardar en Fotos</b>.</p>
+    </div>
+
+    <h3>Opción 1: uno por uno, sin instalar nada</h3>
+    <p class="sub">Necesitas iOS 17 o más reciente.</p>
     <ol>
-      <li>Guarda los stickers en Fotos.
-        <button class="btn" type="button" id="save-all" data-goatcounter-click="basi-iphone-guardar" data-goatcounter-title="Basi: guardar los 13 en Fotos" hidden>Guardar los 13 en Fotos</button>
-        <p class="note" id="save-hint" hidden>En el menú que aparece, toca <b>Guardar 13 imágenes</b>.</p>
-        <p class="note" id="save-manual">Toca un sticker de esta página, mantenlo presionado y toca <b>Guardar en Fotos</b>.</p>
-      </li>
       <li>En un chat de WhatsApp, toca el ícono de stickers en la caja de mensaje y luego el <b>+</b> grande.</li>
       <li>Elige un Basi de tus fotos y toca <b>Enviar</b>. WhatsApp lo guarda en tus stickers para la próxima vez.</li>
+    </ol>
+
+    <h3>Opción 2: los 13 como un paquete</h3>
+    <ol>
+      <li>Instala <b>Sticker Maker Studio</b>, una app gratis (tiene anuncios).
+        <a class="btn alt" href="https://apps.apple.com/app/id1443326857" data-goatcounter-click="basi-iphone-app" data-goatcounter-title="Basi: abrir Sticker Maker Studio en App Store">Abrir en App Store</a>
+      </li>
+      <li>Crea un paquete nuevo llamado <b>Basi by stevkazt</b> y agrega los 13 stickers desde tus fotos.
+        <p class="note">Si te pide un ícono para el paquete, guarda <a href="png/basi-icono.png" data-goatcounter-click="basi-iphone-icono" data-goatcounter-title="Basi: abrir ícono del paquete">este ícono</a> y úsalo.</p>
+      </li>
+      <li>Toca <b>Agregar a WhatsApp</b>.</li>
     </ol>
   </section>
 
